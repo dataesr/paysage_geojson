@@ -24,3 +24,4 @@ LIST_MISSING = ['GIB', 'NRU', 'CYM', 'CPV', 'BRB', 'GRD', 'SGP', 'SXM', 'FSM', '
 #MongoDB
 MONGO_DB = "paysage-staging"
 MONGO_COLLECTION = "geographicalcategories2"
+MONGO_COLLECTION_SOURCE = "geographicalcategories_hafsa"
