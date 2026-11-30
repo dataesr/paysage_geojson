@@ -7,8 +7,7 @@ import requests
 from dotenv import load_dotenv
  
 from config import (
-    MONGOIMPORT, MONGO_DB, MONGO_COLLECTION,
-    PAYSAGE_URL_PROD, PAYSAGE_URL_STAGING,
+    MONGO_DB, MONGO_COLLECTION,
 )
  
  
@@ -35,8 +34,11 @@ def dump_mongo(fichier):
     load_dotenv()
  
     u = os.getenv("MONGO_URL")
+    MONGOIMPORT = os.getenv("MONGOIMPORT")
     if not u:
         raise SystemExit("MONGO_URL n'est pas dans le .env")
+    if not MONGOIMPORT:
+            raise SystemExit("MONGOIMPORT n'est pas dans le .env - c'est le chemin vers mongoDB en local")
  
     base, db, query = re.match(r"^(mongodb(?:\+srv)?://[^/?]+)/?([^?]*)\??(.*)$", u.strip()).groups()
     if db and "authSource" not in query:

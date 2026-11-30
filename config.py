@@ -22,10 +22,5 @@ WORLD_COLS = ['ADM0_A3', 'ISO_A3', 'ISO_A3_EH', 'BRK_A3', 'GU_A3', 'SU_A3', 'SOV
 LIST_MISSING = ['GIB', 'NRU', 'CYM', 'CPV', 'BRB', 'GRD', 'SGP', 'SXM', 'FSM', 'DMA', 'IMN', 'MUS', 'TUV', 'HKG', 'KIR', 'MLT', 'GUM', 'MAC', 'FRO', 'KNA', 'ASM', 'TCA', 'BMU', 'GIB', 'SMR', 'MAF', 'VCT', 'MNP', 'CUW', 'BHR', 'ATG', 'VGB', 'VAT', 'COM', 'AND', 'MCO', 'SYC', 'MDV', 'MHL', 'LIE', 'TON', 'STP', 'WSM', 'PLW', 'ABW', 'LCA']
 
 #MongoDB
-MONGOIMPORT = r"C:\Program Files\MongoDB\Tools\100\bin\mongoimport.exe"
 MONGO_DB = "paysage-staging"
 MONGO_COLLECTION = "geographicalcategories2"
-
-#API Paysage
-PAYSAGE_URL_PROD = "https://api.paysage.dataesr.ovh/structures"
-PAYSAGE_URL_STAGING = "https://paysage-api.staging.dataesr.ovh/structures"
