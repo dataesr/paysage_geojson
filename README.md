@@ -1,4 +1,4 @@
-## ⚠️ This project has been archived. The new project is now here : https://github.com/dataesr/paysage-api.
+## ⚠️ This project has been archived. The new project is now here : https://github.com/dataesr/paysage-api. In the folder notebooks/paysage_geojson.
 
 # Map geometry update
 
