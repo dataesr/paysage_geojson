@@ -20,7 +20,7 @@ Each function returns a dictionary `{originalId: GeoJSON}`.
 ## Project structure
 
 ```
-├── carte.ipynb           # notebook: the steps, top to bottom
+├── update_geojson.ipynb           # notebook: the steps, top to bottom
 ├── config.py             # URLs, constants, file names, Mongo / API settings
 ├── fonctions_geo.py      # geometry building (get_uu, get_dep, get_aca, get_reg, get_pays)
 ├── fonctions_export.py   # replacement, MongoDB import, Paysage structures
