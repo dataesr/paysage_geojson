@@ -1,4 +1,4 @@
-## ⚠️ This project has been archived. The new project is now here : https://github.com/dataesr/scanr-ui.
+## ⚠️ This project has been archived. The new project is now here : https://github.com/dataesr/paysage-api.
 
 # Map geometry update
 
