@@ -9,20 +9,20 @@ This project rebuilds the geometries (GeoJSON) of the geographical categories in
 
 ## Levels handled
 
-| Level | Source | Function |
-|---|---|---|
-| `urbanUnity` | INSEE, 2020 urban unit boundaries | `get_uu()` |
-| `department` | data.gouv.fr | `get_dep()` |
-| `academy` | Union of each academy's departments (data.gouv.fr links) | `get_aca()` |
-| `region` | data.gouv.fr (+ `R00` = overseas territories grouped together) | `get_reg()` |
-| `country` | Natural Earth 1:10m | `get_pays()` |
+| Level        | Source                                                         | Function     |
+| ------------ | -------------------------------------------------------------- | ------------ |
+| `urbanUnity` | INSEE, 2020 urban unit boundaries                              | `get_uu()`   |
+| `department` | data.gouv.fr                                                   | `get_dep()`  |
+| `academy`    | Union of each academy's departments (data.gouv.fr links)       | `get_aca()`  |
+| `region`     | data.gouv.fr (+ `R00` = overseas territories grouped together) | `get_reg()`  |
+| `country`    | Natural Earth 1:10m                                            | `get_pays()` |
 
 Each function returns a dictionary `{originalId: GeoJSON}`.
 
 ## Project structure
 
 ```
-├── update_geojson.ipynb           # notebook: the steps, top to bottom
+├── update_geojson.ipynb  # notebook: the steps, top to bottom
 ├── config.py             # URLs, constants, file names, Mongo / API settings
 ├── fonctions_geo.py      # geometry building (get_uu, get_dep, get_aca, get_reg, get_pays)
 ├── fonctions_export.py   # replacement, MongoDB import, Paysage structures
@@ -51,18 +51,18 @@ MONGOIMPORT=path/to/your/mongoimport ex:C:\Program Files\MongoDB\Tools\<version>
 
 ## Usage
 
-Open `carte.ipynb` and run the cells in order:
+Open `update_geojson.ipynb` and run the cells in order:
 
- | Content |
-|---|
- | Imports and loading of `carte.json` |
- | Urban units |
- | Departments |
- | Academies (depends on step 2) |
- | Regions |
- | Countries |
- | Geometry replacement → writes `carte_update.json` |
- | MongoDB import |
+| Content                                           |
+| ------------------------------------------------- |
+| Imports and loading of `carte.json`               |
+| Urban units                                       |
+| Departments                                       |
+| Academies (depends on step 2)                     |
+| Regions                                           |
+| Countries                                         |
+| Geometry replacement → writes `carte_update.json` |
+| MongoDB import                                    |
 
 After each building step, a check cell (`ids_manquants`) lists the identifiers from `carte.json` that have no new geometry. #An empty list means everything is covered.#
 
