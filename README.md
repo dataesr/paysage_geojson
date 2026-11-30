@@ -1,3 +1,5 @@
+## ⚠️ This project has been archived. The new project is now here : https://github.com/dataesr/scanr-ui.
+
 # Map geometry update
 
 This project rebuilds the geometries (GeoJSON) of the geographical categories in `carte.json` from open data sources, then:
