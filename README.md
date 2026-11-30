@@ -26,7 +26,7 @@ Each function returns a dictionary `{originalId: GeoJSON}`.
 ├── fonctions_export.py   # replacement, MongoDB import, Paysage structures
 ├── requirements.txt
 ├── carte.json            # (to provide) original map
-└── .env                  # (to create) 
+└── .env                  # (to create) credentials, not versioned
 ```
 
 ## Installation
@@ -35,7 +35,7 @@ Each function returns a dictionary `{originalId: GeoJSON}`.
 pip install -r requirements.txt
 ```
 
-Additional requirement for the MongoDB import: the **`mongoimport`** tool (MongoDB Database Tools). Its path is set in `config.py` (`MONGOIMPORT`).
+Additional requirement for the MongoDB import: the mongoimport tool (MongoDB Database Tools). Its path is set in the .env file (MONGOIMPORT, see Configuration below).
 
 ## Configuration
 
@@ -44,6 +44,7 @@ Create a `.env` file at the project root:
 ```
 MONGO_URL=`mongodb url`
 API_key_paysage=your_api_key
+MONGOIMPORT=path/to/your/mongoimport ex:C:\Program Files\MongoDB\Tools\<version>\bin\mongoimport.exe whithout the quotes
 ```
 
 ## Usage
